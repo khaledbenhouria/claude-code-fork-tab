@@ -39,7 +39,7 @@ install_container() {
   done
   [ -n "$launcher" ] && [ -n "$settings" ] && [ -n "$mount" ] || usage
   [[ "$mount" == /* ]] || die "--home-mount must be an absolute path"
-  [ "$mount" = "$HOME" ] || [ ! -d "$mount" ] || die "$mount exists here; run this on your own machine, not inside the container"
+  [ ! -e /.dockerenv ] && [ ! -e /run/.containerenv ] || die "this is a container; run it on your own machine"
 
   local base="$HOME/.claude-fork-tab" units="$HOME/.config/systemd/user" command
   command="$(type -P "$launcher")" || die "$launcher is not a command"
