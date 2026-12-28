@@ -1,0 +1,7 @@
+{
+  "name": "claude-code-fork-tab",
+  "owner": { "name": "khaledbenhouria" },
+  "plugins": [
+    { "name": "fork-tab", "source": "./direct", "description": "/fork opens the forked conversation in a new Warp or Ptyxis tab" }
+  ]
+}

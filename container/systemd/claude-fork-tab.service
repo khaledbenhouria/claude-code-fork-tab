@@ -1,0 +1,6 @@
+[Unit]
+Description=Open Claude Code container forks in a terminal tab
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/python3 %h/.claude-fork-tab/open-tab.py
+KillMode=process

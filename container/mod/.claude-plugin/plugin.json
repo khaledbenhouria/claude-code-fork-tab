@@ -1,0 +1,1 @@
+{ "name": "fork-tab", "version": "0.1.0", "description": "/fork opens the forked conversation in a new Warp or Ptyxis tab on the host, from Claude Code in a container; /fork --bg keeps the built-in background fork" }

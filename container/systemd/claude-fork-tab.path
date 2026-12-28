@@ -1,0 +1,6 @@
+[Unit]
+Description=Open a terminal tab when /fork is used in a Claude Code container
+[Path]
+DirectoryNotEmpty=%h/.claude-fork-tab/queue
+[Install]
+WantedBy=default.target
